@@ -1,0 +1,11 @@
+data:
+  split: cross_area
+
+search:
+  samples_per_node: 16
+  pruning_budget: 4
+  candidate_count: 2
+  schedules:
+    100: [100, 50]
+    200: [200, 100, 50]
+    400: [400, 200, 100, 50]

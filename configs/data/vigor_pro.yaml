@@ -1,0 +1,4 @@
+data:
+  grids: [2, 5, 10]
+  neighbor_tolerance_m: 10
+  overlap: 0.5

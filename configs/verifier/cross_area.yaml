@@ -1,0 +1,7 @@
+data:
+  split: cross_area
+
+verifier:
+  min_candidate_separation_m: 10
+  seed: 42
+  candidate_crop_size: 640
